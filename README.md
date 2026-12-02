@@ -40,5 +40,3 @@ The chart follows the Sacramento Valley rice cycle: winter flooding for straw de
 ## Tools
 Google Earth Engine (JavaScript API), Sentinel-2
 
-## Author
-Dominic Larkin, Geography, California State University, Chico
