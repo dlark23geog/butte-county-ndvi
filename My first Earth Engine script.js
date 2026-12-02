@@ -1,4 +1,4 @@
-// My first Earth Engine script
+// butte_ndvi.js
 print('Hello from Chico!');
 Map.setCenter(-121.84, 39.73, 10); // longitude, latitude, zoom
 Map.setOptions('HYBRID');
