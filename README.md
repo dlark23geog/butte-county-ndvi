@@ -36,7 +36,35 @@ The chart follows the Sacramento Valley rice cycle: winter flooding for straw de
 
 ### True color composite
 ![True color](true_color.png)
+## Python version
 
+[`butte_ndvi_python.ipynb`](butte_ndvi_python.ipynb) rebuilds the same analysis in Python (Google Colab, Earth Engine Python API, pandas, matplotlib) and extends it:
+
+- **Automated sampling:** NDVI is sampled at seven named locations in one step and returned as a sorted pandas table, instead of clicking each point by hand.
+- **Validation:** two sample points first returned values that didn't fit their land cover (downtown Chico at 0.56, Bidwell Park at 0.13). The coordinates were corrected, and the rerun gave 0.04 and 0.88.
+- **Automated crop calendar:** the notebook finds the key dates in a rice field's year from 58 clear Sentinel-2 observations.
+
+| Location | NDVI (summer 2025) |
+|---|---|
+| Rice field (near Richvale) | 0.92 |
+| Lower Bidwell Park | 0.88 |
+| Camp Fire area (Concow) | 0.70 |
+| Orchard (near Durham) | 0.48 |
+| Foothill grassland (North Table Mountain) | 0.18 |
+| Downtown Chico | 0.04 |
+| Lake Oroville | -0.02 |
+
+![Rice field NDVI 2025](rice_ndvi_2025.png)
+
+| Event | Date | NDVI |
+|---|---|---|
+| Winter flood (post-harvest straw decomposition) | February 22 | -0.41 |
+| Planting flood | June 2 | -0.09 |
+| Peak canopy | August 16 | 0.96 |
+
+The first version of the analysis reported February 22 as "the flood date" because it simply took the lowest value of the year. That was the winter flood, not planting. Restricting the search to April–July separated the two and shows this grower floods heavily in winter, a management practice visible from space. Planting flood to peak canopy took 75 days.
+
+The daily values are in [`rice_ndvi_2025.csv`](rice_ndvi_2025.csv).
 ## Tools
-Google Earth Engine (JavaScript API), Sentinel-2
+Google Earth Engine (JavaScript and Python APIs), Sentinel-2, Google Colab, pandas, matplotlib
 
