@@ -68,3 +68,4 @@ The daily values are in [`rice_ndvi_2025.csv`](rice_ndvi_2025.csv).
 ## Tools
 Google Earth Engine (JavaScript and Python APIs), Sentinel-2, Google Colab, pandas, matplotlib
 
+Built with guidance from an AI assistant (Claude); I ran the analysis, checked results and wrote the interpretation.
